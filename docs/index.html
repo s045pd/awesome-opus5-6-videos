@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- Required: the video host refuses requests that carry another site's referrer. -->
+<meta name="referrer" content="no-referrer">
+<title>Awesome Opus 5.6 Videos</title>
+<meta name="description" content="Hours of animation, 3D scenes and games that people made by asking Claude Opus 5.6 to write the code. Watch the whole reel.">
+<link rel="canonical" href="https://s045pd.github.io/awesome-opus5-6-videos/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Awesome Opus 5.6 Videos">
+<meta property="og:description" content="Animation, 3D scenes and games that people made by asking Claude Opus 5.6 to write the code.">
+<meta property="og:url" content="https://s045pd.github.io/awesome-opus5-6-videos/">
+<meta property="og:image" content="https://s045pd.github.io/awesome-opus5-6-videos/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#121314">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/sofia-sans-extra-condensed.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="works.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="room" id="top">
+  <div class="screen" id="screen" aria-hidden="true"><video muted playsinline></video><video muted playsinline></video></div>
+  <header>
+    <a class="name" href="#top">Awesome Opus 5.6 Videos</a>
+    <nav>
+      <button id="lang" type="button" lang="zh-CN">中文</button>
+      <a class="star" href="https://github.com/s045pd/awesome-opus5-6-videos"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .8l2.2 4.6 5 .7-3.6 3.5.9 5L8 12.2l-4.5 2.4.9-5L.8 6.1l5-.7z"/></svg><span data-t="star">Star on GitHub</span></a>
+    </nav>
+  </header>
+  <div class="title">
+    <h1 data-t="h1"><span data-n="hours">2</span> hours <span data-n="minutes">38</span> minutes of video, written as code</h1>
+    <p data-t="sub"><span data-n="count">171</span> works by <span data-n="authors">138</span> people who asked Claude Opus 5.6 to write the animation, the 3D scene or the game.</p>
+    <p class="do"><button class="main" id="play" type="button" data-t="play">Play the reel</button><a href="#works" data-t="browse">Browse the works</a></p>
+  </div>
+  <div class="strip">
+    <p class="now"><span id="now"></span><button id="pause" type="button" hidden></button></p>
+    <canvas id="reel" tabindex="0" role="slider" aria-label="Reel" aria-valuemin="1" aria-valuenow="1"></canvas>
+    <div class="marks" id="marks"></div>
+  </div>
+</section>
+
+<main>
+  <section id="works">
+    <h2 data-t="works">The works</h2>
+    <div class="tools">
+      <div class="cats" id="cats" role="group" aria-label="Category"></div>
+      <div class="find">
+        <input id="q" type="search" autocomplete="off" aria-label="Search" placeholder="Search title, creator, tool">
+        <select id="tag" aria-label="Tool"></select>
+        <select id="sort" aria-label="Sort"></select>
+      </div>
+    </div>
+    <p class="found" id="found" role="status"></p>
+    <div class="wall" id="wall"></div>
+  </section>
+
+  <section id="prompts">
+    <h2 data-t="prompts">Prompts to copy</h2>
+    <p class="lead" data-t="promptsLead">Most posts leave the prompt out. These include it.</p>
+    <div class="scripts" id="scripts"></div>
+  </section>
+
+  <section class="billing" id="credits">
+    <h2 data-t="credits">Written by</h2>
+    <p id="names"></p>
+    <p class="end" data-t="end">Every video belongs to its creator and plays from the original post. If yours should be changed or removed, open an issue.</p>
+    <p class="do"><a class="main" href="https://github.com/s045pd/awesome-opus5-6-videos/issues/new?template=submit.yml" data-t="submit">Submit a work</a><a href="https://github.com/s045pd/awesome-opus5-6-videos" data-t="star">Star on GitHub</a></p>
+    <p class="fine" data-t="fine">Unofficial. Not affiliated with Anthropic.</p>
+  </section>
+</main>
+
+<dialog id="viewer" aria-labelledby="vt">
+  <div class="stage"><video id="film" controls playsinline></video><p id="fail" hidden></p></div>
+  <div class="info">
+    <div>
+      <h2 id="vt"></h2>
+      <p id="vm"></p>
+      <p class="links" id="vl"></p>
+    </div>
+    <div class="words" id="vx"></div>
+  </div>
+  <div class="turn"><button id="prev" type="button" data-t="prev">Previous</button><button id="next" type="button" data-t="next">Next</button><button id="close" type="button" data-t="close">Close</button></div>
+</dialog>
+<noscript><p class="fine">The reel needs JavaScript. The full list is <a href="https://github.com/s045pd/awesome-opus5-6-videos">on GitHub</a>.</p></noscript>
+<script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+name: Submit a work
+description: Something made with Claude Opus 5.6 that people should see
+title: "Submit: "
+body:
+  - type: input
+    id: post
+    attributes:
+      label: Link to the original post / 原帖链接
+      placeholder: https://x.com/...
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category / 分类
+      options:
+        - Motion graphics and films / 动态图形与短片
+        - 3D scenes / 3D 场景
+        - Games and interactive / 游戏与交互
+        - Explainers / 讲解动画
+        - Apps, UI and websites / 应用、界面与网站
+  - type: input
+    id: demo
+    attributes:
+      label: Live demo or source, if public / 在线演示或源码
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt, if the creator published it / 作者公开的提示词
+  - type: checkboxes
+    id: mine
+    attributes:
+      label: About you / 关于你
+      options:
+        - label: I made this / 这是我的作品
